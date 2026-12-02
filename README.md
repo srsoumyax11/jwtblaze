@@ -30,9 +30,3 @@ Responsible usage
 This tool is intended for authorized security testing only. Do not use it on
 systems you do not own or do not have explicit written permission to test. See
 SECURITY.md for details.
-
-More details, examples, and the original ASCII banner are below.
-
----
-
-(Original README content retained below — see full project README for examples and details.)
